@@ -1,0 +1,5 @@
+Metrik,Nilai
+Jumlah cluster,4.0
+Silhouette Score,0.3616825028591985
+Davies-Bouldin Index,0.9317272495472517
+Calinski-Harabasz Score,5007.85308718821
