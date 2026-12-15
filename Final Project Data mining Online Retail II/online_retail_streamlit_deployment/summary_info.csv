@@ -1,0 +1,17 @@
+Indikator,Nilai
+Jumlah baris produk untuk analisis,1005883
+Jumlah invoice produk unik,41356
+Jumlah StockCode produk unik (kode analisis),4856
+Jumlah pelanggan teridentifikasi,5853
+Jumlah negara,43
+Tanggal transaksi paling awal,2009-12-01 07:45:00
+Tanggal transaksi paling akhir,2011-12-09 12:50:00
+Total unit produk terjual,11431335
+Total nilai pembelian produk,19643314.656999998
+Baris produk tanpa Customer ID,229226
+Baris produk tanpa Description,543
+Seluruh baris historis nonproduk yang dipisahkan,5848
+Baris nonproduk pada kandidat pembelian,4651
+Seluruh baris historis Unclassified untuk investigasi,19
+Unclassified pada kandidat pembelian,0
+Jumlah StockCode Unclassified pada data setelah deduplikasi,19
