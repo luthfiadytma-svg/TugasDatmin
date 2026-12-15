@@ -1,0 +1,52 @@
+/* Setiap kartu memiliki lebar acuannya sendiri. Tidak ada pemotongan angka. */
+.counter-root{container-type:inline-size;display:block;width:100%;font-family:"Nunito",Arial,sans-serif;color:#172B40}
+.counter-root *{box-sizing:border-box}
+.counter-grid{display:grid;align-items:stretch;gap:14px;padding:2px 0 3px}
+.counter-grid.strip{grid-template-columns:minmax(0,2.02fr) repeat(4,minmax(0,1fr))}
+.counter-grid.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.counter-tile{
+  position:relative;container-type:inline-size;min-width:0;display:flex;flex-direction:column;
+  justify-content:space-between;align-items:flex-start;gap:11px;min-height:148px;
+  padding:19px clamp(14px,1.6cqi,24px);border:1px solid #DBE4EC;background:#fff;
+  border-radius:24px;box-shadow:0 2px 5px rgba(23,43,64,.025);
+  animation:ori-arrival 510ms cubic-bezier(.2,.78,.2,1) both;
+}
+.counter-tile.revenue{
+  background:#F58E29;color:#122E3D;border-color:#F58E29;box-shadow:none;
+  border-radius:27px;padding:20px clamp(20px,2cqi,29px);
+}
+.counter-label,.counter-hint{color:#50667A;white-space:normal;line-height:1.35;overflow-wrap:anywhere}
+.counter-label{font-size:.94rem;letter-spacing:-.01em;font-weight:700}
+.counter-hint{font-size:.82rem;font-weight:450}
+.revenue .counter-label{color:#122E3D;font-size:1rem;font-weight:800}
+.revenue .counter-hint{color:#1F363E;font-size:.88rem;font-weight:500}
+.counter-value{
+  font-size:clamp(14px,16.1cqi,30px);font-variant-numeric:tabular-nums lining-nums;
+  letter-spacing:-.039em;font-weight:700;line-height:1.15;white-space:nowrap;
+  font-family:"IBM Plex Mono","Courier New",monospace;font-feature-settings:"tnum";direction:ltr;unicode-bidi:isolate;
+}
+.revenue .counter-value,.pair .counter-value{font-size:clamp(15px,11.65cqi,39px);font-weight:700}
+.counter-reader{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@container (max-width:945px) {
+  .counter-grid.strip{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .strip .revenue{grid-column:1/-1;min-height:142px;padding:18px 24px;gap:6px}
+  .strip .counter-tile:not(.revenue){min-height:122px;padding:15px}
+}
+@container (max-width:660px) {
+  .counter-grid.strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .counter-grid.pair{grid-template-columns:1fr;gap:10px}
+  .counter-tile{border-radius:19px;gap:8px}
+  .counter-label{font-size:.89rem}
+  .counter-hint{font-size:.79rem}
+}
+@container (max-width:314px) {
+  .counter-grid.strip{grid-template-columns:1fr}
+  .counter-tile,.strip .counter-tile:not(.revenue),.strip .revenue{min-height:102px;padding:14px}
+}
+@keyframes ori-arrival {
+  from{opacity:0;transform:translateY(10px) scale(.989)}
+  to{opacity:1;transform:translateY(0) scale(1)}
+}
+@media (prefers-reduced-motion:reduce){.counter-tile{animation:none;transform:none;opacity:1}}
+@media print{.counter-tile{animation:none;print-color-adjust:exact}}
+
