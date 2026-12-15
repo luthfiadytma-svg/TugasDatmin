@@ -1,7 +1,0 @@
-Tahap,Baris_Tersisa,Baris_Terbuang,Alasan
-Data mentah gabungan,1067371,0,Penggabungan dua sheet Online Retail II.
-Setelah exact deduplication,1033036,34335,Menghapus baris yang identik pada seluruh kolom.
-Setelah imputasi dan klasifikasi,1033036,0,Tidak ada baris dihapus; missing value yang belum pulih tetap ditandai.
-Kandidat pembelian valid,1010534,22502,"Mengecualikan invoice pembatalan, Quantity tidak positif, Price negatif, atau atribut wajib kosong."
-Produk terverifikasi,1005883,4651,Kode nonproduk dan StockCode yang belum terklasifikasi dipisahkan.
-Dataset final setelah transformasi/reduksi,1005883,0,Pemilihan atribut dan feature engineering; tidak mengurangi baris.
